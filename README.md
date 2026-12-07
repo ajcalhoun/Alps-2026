@@ -1,4 +1,4 @@
-# Alps 2026
+# Christmas Markets 2026
 
 AJ & Emery's Christmas-market road trip through Bavaria, Tirol and Franconia, Dec 17-24, 2026.
 
