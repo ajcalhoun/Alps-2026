@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alps 2026</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KICA8cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMWMxOTE3Ii8+CiAgPHJlY3QgeD0iMTgiIHk9IjM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNDQiIHJ4PSI3IiBmaWxsPSIjYTc4NTYwIi8+CiAgPHJlY3QgeD0iMzciIHk9IjI2IiB3aWR0aD0iMjYiIGhlaWdodD0iMTQiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNhNzg1NjAiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxyZWN0IHg9IjE4IiB5PSI1NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjgiIGZpbGw9IiMxYzE5MTciIG9wYWNpdHk9IjAuMzUiLz4KICA8cmVjdCB4PSI0NCIgeT0iNTMiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiNkNGE5NmEiLz4KICA8bGluZSB4MT0iMjgiIHkxPSI0OCIgeDI9IjQwIiB5Mj0iNDgiIHN0cm9rZT0iI2ZhZjhmNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuNiIvPgogIDxsaW5lIHgxPSIyOCIgeTE9IjY1IiB4Mj0iNDAiIHkyPSI2NSIgc3Ryb2tlPSIjZmFmOGY1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC42Ii8+CiAgPGxpbmUgeDE9IjI4IiB5MT0iNzMiIHgyPSI0MCIgeTI9IjczIiBzdHJva2U9IiNmYWY4ZjUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjYiLz4KICA8cG9seWxpbmUgcG9pbnRzPSI1Niw0NSA1OSw0OSA2Niw0MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDRhOTZhIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwb2x5bGluZSBwb2ludHM9IjU2LDYyIDU5LDY2IDY2LDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkNGE5NmEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI4MyIgcj0iNCIgZmlsbD0iIzFjMTkxNyIgb3BhY2l0eT0iMC41Ii8+CiAgPGNpcmNsZSBjeD0iNzAiIGN5PSI4MyIgcj0iNCIgZmlsbD0iIzFjMTkxNyIgb3BhY2l0eT0iMC41Ii8+Cjwvc3ZnPg=="/>
+  <link rel="apple-touch-icon" href="192 × 192 PNG.png"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Alps 2026"/>
+  <link rel="manifest" href="manifest.json"/>
+  <meta name="theme-color" content="#1c1917"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --orange:#C0392B;--orange-2:#A93226;--orange-text:#7B241C;--navy:#173A52;--sand:#E5C07B;
+      --bg:#F4F6F8;--card:#FFFFFF;--rule:#D1D5DB;--text:#111827;--muted:#4B5563;
+      --shadow:0px 4px 12px rgba(0,0,0,0.08);--radius:12px;--hdr:148px
+    }
+    html,body,#root{height:100%}
+    body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.5}
+
+    /* HEADER */
+    .app-header{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--navy);padding:18px 24px 0;text-align:center}
+    .header-title{font-size:clamp(18px,4.5vw,28px);font-weight:700;color:#fff;letter-spacing:-.3px;line-height:1.1}
+    .header-dates{margin-top:3px;font-size:11px;font-weight:400;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5)}
+    .header-route{margin-top:2px;font-size:13px;color:rgba(255,255,255,.65);letter-spacing:.3px}
+    .tab-bar{display:flex;margin-top:12px}
+    .tab-btn{flex:1;padding:10px 0;border:none;background:none;font-family:'Inter',sans-serif;font-size:12px;font-weight:500;color:rgba(255,255,255,.6);cursor:pointer;border-bottom:2px solid transparent;transition:all .18s}
+    .tab-btn.active{color:#fff;border-bottom-color:var(--sand)}
+    .tab-btn:hover:not(.active){color:rgba(255,255,255,.7)}
+
+    .tab-content{padding-top:calc(var(--hdr) + 2px);max-width:820px;margin:0 auto;padding-left:16px;padding-right:16px;padding-bottom:60px}
+    .sl{font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:24px 0 12px;display:flex;align-items:center;gap:10px}
+    .sl::after{content:'';flex:1;height:1px;background:var(--rule)}
+    .sl:first-child{margin-top:20px}
+
+    /* WEATHER */
+    .weather-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+    .weather-card{border:1px solid var(--rule);border-radius:var(--radius);padding:13px 15px;background:var(--card);border-left-width:3px;box-shadow:var(--shadow)}
+    .wc-zone{font-weight:600;font-size:13px}
+    .wc-dates{font-size:11px;color:var(--muted);margin:2px 0 5px}
+    .wc-desc{font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px}
+    .wc-forecast{border-top:1px dashed var(--rule);padding-top:8px}
+    .wc-days{display:flex;gap:3px;overflow-x:auto;padding-bottom:2px}
+    .wc-day{flex:1;min-width:36px;text-align:center;background:var(--bg);border-radius:8px;padding:5px 2px}
+    .wc-day-label{font-size:10px;font-weight:600;color:var(--muted);margin-bottom:1px}
+    .wc-day-icon{font-size:13px;margin:2px 0}
+    .wc-day-hi{font-size:11px;font-weight:600}
+    .wc-day-lo{font-size:10px;color:var(--muted)}
+    .wc-day-rain{font-size:10px;color:#1d4ed8;margin-top:1px;font-weight:500}
+    .wc-pending{padding:6px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .wc-avgs{font-size:12px;font-weight:600;color:var(--muted)}
+    .wc-avgs small{font-weight:300;font-size:10px;margin-left:2px}
+    .wc-eta{font-size:10px;background:var(--bg);border-radius:99px;padding:2px 8px;color:var(--muted);white-space:nowrap}
+    .wc-loading{font-size:11px;color:var(--muted);font-style:italic;padding:6px 0}
+    .wx-footer{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .wx-updated{font-size:11px;color:var(--muted);font-style:italic}
+    .refresh-btn{font-size:11px;font-family:'Inter',sans-serif;background:none;border:1px solid var(--rule);border-radius:99px;padding:3px 10px;color:var(--muted);cursor:pointer;transition:all .15s}
+    .refresh-btn:hover{border-color:var(--navy);color:var(--navy)}
+    .refresh-btn:disabled{opacity:.5;cursor:default}
+
+    /* DAY CARDS */
+    .day-card{background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);margin-bottom:10px;overflow:hidden;box-shadow:var(--shadow)}
+    .day-header{display:flex;align-items:stretch;cursor:pointer;user-select:none}
+    .day-num{width:48px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:white;min-height:64px}
+    .day-header-body{flex:1;padding:11px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .day-header-left{flex:1;min-width:0}
+    .day-date-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+    .day-title{font-size:14px;font-weight:600;color:var(--text);line-height:1.3}
+    .day-location{font-size:11px;color:var(--muted);margin-top:2px}
+    .day-header-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+    .day-wx{text-align:right}
+    .day-wx-icon{font-size:15px;line-height:1}
+    .day-wx-temps{font-size:11px;font-weight:600;white-space:nowrap;margin-top:1px}
+    .day-wx-rain{font-size:10px;color:#3b82f6;white-space:nowrap;margin-top:1px}
+    .day-wx-pending{font-size:11px;color:var(--muted);white-space:nowrap}
+    .day-chevron{font-size:11px;color:var(--muted);transition:transform .2s;flex-shrink:0}
+    .day-chevron.open{transform:rotate(180deg)}
+    .day-body{border-top:1px solid var(--rule);padding:12px 14px 14px}
+    .day-tip{background:#FFF3F0;border-left:3px solid var(--orange);border-radius:8px;padding:8px 12px;font-size:13px;color:#7C2D12;line-height:1.6;margin-bottom:12px}
+    .day-tip strong{font-weight:700;color:#7C2D12}
+
+    /* SPLIT TIMELINE */
+    .split-timeline{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+    .split-col{}
+    .split-col-label{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:8px;padding-bottom:5px;border-bottom:1px solid var(--rule)}
+
+    /* TIMELINE */
+    .timeline{display:flex;flex-direction:column}
+    .tl-item{display:flex;gap:9px;align-items:flex-start;position:relative}
+    .tl-item:not(:last-child) .tl-dot-wrap::after{content:'';position:absolute;left:5px;top:13px;width:1px;bottom:-6px;background:var(--rule)}
+    .tl-dot-wrap{position:relative;flex-shrink:0;width:11px}
+    .tl-dot{width:11px;height:11px;border-radius:50%;background:var(--rule);position:relative;z-index:1;margin-top:3px}
+    .tl-dot.highlight{background:var(--orange)}
+    .tl-dot.flight{background:var(--navy)}
+    .tl-dot.food{background:#16a34a}
+    .tl-dot.church{background:#2563eb}
+    .tl-dot.key{background:var(--orange-2)}
+    .tl-text{padding-bottom:9px;flex:1;min-width:0}
+    .tl-time{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.5px;margin-bottom:1px}
+    .tl-desc{font-size:13px;color:var(--text);line-height:1.5}
+    .tl-note{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.5}
+
+    /* PACKING */
+    .progress-bar-wrap{background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);padding:14px 16px;margin-bottom:4px;box-shadow:var(--shadow)}
+    .progress-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .progress-title{font-size:13px;font-weight:600}
+    .progress-frac{font-size:12px;color:var(--muted)}
+    .progress-track{height:5px;background:var(--rule);border-radius:99px;overflow:hidden}
+    .progress-fill{height:100%;background:linear-gradient(90deg,var(--orange),var(--orange-2));border-radius:99px;transition:width .4s ease}
+    .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+    .filter-btn{padding:5px 13px;border-radius:99px;border:1px solid var(--rule);background:var(--card);font-family:'Inter',sans-serif;font-size:12px;font-weight:500;color:var(--muted);cursor:pointer;transition:all .15s}
+    .filter-btn:hover{border-color:var(--navy);color:var(--navy)}
+    .filter-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .pack-section{margin-bottom:6px;border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+    .pack-header{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;cursor:pointer;user-select:none;transition:background .1s}
+    .pack-header:hover{background:var(--bg)}
+    .pack-header-left{font-weight:600;font-size:14px}
+    .pack-header-right{display:flex;align-items:center;gap:8px}
+    .pack-count{font-size:11px;color:var(--muted)}
+    .pack-chevron{font-size:10px;color:var(--muted);transition:transform .2s}
+    .pack-chevron.open{transform:rotate(180deg)}
+    .pack-items{padding:4px 12px 10px;border-top:1px solid var(--rule)}
+    .pack-item{display:flex;align-items:flex-start;gap:10px;padding:7px 5px;border-radius:8px;cursor:pointer;transition:background .1s}
+    .pack-item:hover{background:var(--bg)}
+    .pack-item.done{text-decoration:line-through;color:var(--muted)}
+    .checkbox{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--rule);background:white;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;transition:all .15s}
+    .checkbox.checked{background:var(--orange);border-color:var(--orange)}
+    .checkbox.checked::after{content:'✓';color:white;font-size:10px;font-weight:700}
+    .item-text{font-size:13.5px;line-height:1.4;flex:1}
+    .item-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+    .tag{font-size:10px;font-weight:600;letter-spacing:.5px;padding:1px 7px;border-radius:99px;text-transform:uppercase}
+    .tag-required{background:#FFF3F0;color:#9A3412;border:1px solid rgba(244,81,30,.25)}
+    .tag-itinerary{background:#FFF7ED;color:#C2410C;border:1px solid rgba(246,193,119,.5)}
+    .tag-wedding{background:#fdf2f8;color:#9d174d;border:1px solid #fbcfe8}
+    .tag-church{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
+    .tag-beach{background:#ecfeff;color:#0e7490;border:1px solid #a5f3fc}
+    .app-footer{text-align:center;margin-top:28px;font-size:11px;color:var(--muted);letter-spacing:1px}
+    code{font-size:12px;background:var(--bg);padding:1px 5px;border-radius:4px}
+    @media(max-width:560px){.split-timeline{grid-template-columns:1fr}.weather-grid{grid-template-columns:1fr}:root{--hdr:156px}}
+  </style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { useState, useEffect, useCallback, useRef } = React;
+  const TODAY = new Date().toISOString().slice(0,10);
+  const WEATHER_KEY='alps2026_weather_v1';
+  const WEATHER_TTL=6*60*60*1000;
+  const OM_BASE='https://api.open-meteo.com/v1/forecast';
+
+    const ZONES=[
+    {zone:"🇦🇹 Achensee / Maurach",     start:"2026-12-18",end:"2026-12-19",lat:47.4292,lon:11.7553, color:"#2d7a50",avgHi:34,avgLo:21,avgRain:35,desc:"Lakeside valley, colder than the cities. Snow likely; market evening is outdoors."},
+    {zone:"🇦🇹 Innsbruck & Hall",       start:"2026-12-19",end:"2026-12-20",lat:47.2692,lon:11.4041, color:"#1d4ed8",avgHi:37,avgLo:24,avgRain:30,desc:"Nordkette summit runs 10-15°F colder with wind. Mornings usually clearest for views."},
+    {zone:"🏰 Füssen / Castles",         start:"2026-12-20",end:"2026-12-21",lat:47.5667,lon:10.7000, color:"#b45309",avgHi:36,avgLo:24,avgRain:35,desc:"Marienbrücke path can be icy. Boots with grip for the castle walks."},
+    {zone:"🇩🇪 Rothenburg → Nuremberg", start:"2026-12-21",end:"2026-12-22",lat:49.3765,lon:10.1788, color:"#b91c1c",avgHi:38,avgLo:28,avgRain:30,desc:"Cold and often damp. Evening Christkindlesmarkt is outdoors, dress warm."},
+    {zone:"🇩🇪 Munich",                 start:"2026-12-22",end:"2026-12-25",lat:48.1372,lon:11.5755, color:"#0f766e",avgHi:39,avgLo:28,avgRain:30,desc:"Three full days of outdoor markets and walking. Layers you can shed indoors."},
+  ];
+
+  const wmoEmoji=c=>{c=parseInt(c??0);if(c===0)return'☀️';if(c===1)return'🌤';if(c===2)return'⛅';if(c===3)return'☁️';if([45,48].includes(c))return'🌫';if([51,53,55,56,57].includes(c))return'🌦';if([61,63,65,66,67,80,81,82].includes(c))return'🌧';if([71,73,75,77,85,86].includes(c))return'❄️';if([95,96,99].includes(c))return'⛈';return'🌡';};
+  const dayLabel=s=>{const d=new Date(s+'T12:00:00Z');return['Su','M','T','W','Th','F','Sa'][d.getUTCDay()]+'\u00a0'+d.getUTCDate();};
+  const daysUntil=s=>{const t=new Date();t.setHours(0,0,0,0);return Math.max(0,Math.ceil((new Date(s+'T00:00:00')-t)/86400000)-16);};
+  const timeAgo=ts=>{if(!ts)return null;const m=Math.round((Date.now()-ts)/60000);if(m<1)return'just now';if(m<60)return`${m}m ago`;return`${Math.round(m/60)}h ago`;};
+
+  /* ── GOOGLE SHEETS CONFIG ──────────────────────────────────────────────────
+   * 1. In your Google Sheet, go to File → Share → Publish to web
+   *    OR set sharing to "Anyone with the link" → Viewer
+   * 2. Paste your Sheet ID below (the long string in the URL between /d/ and /edit)
+   * 3. SHEET_GID is the tab ID — 0 for the first tab, find others in the URL (#gid=...)
+   *
+   * Sheet column structure (row 1 = headers, ignored):
+   *   A: Date       e.g. 2026-05-30
+   *   B: Time       e.g. 2:21 PM  (leave blank for no time)
+   *   C: Activity   e.g. Depart MAF → DFW on AA 3652
+   *   D: Notes      e.g. Conf: LAEYVK · Seats 15D & 15F  (optional)
+   *   E: Type       flight | food | highlight | church | key  (optional)
+   *   F: Group      left | right | all  (use left/right for split-timeline days like
+   *                 May 30, May 31, Jun 12; leave blank or "all" for whole-group events)
+   * ─────────────────────────────────────────────────────────────────────── */
+  const SHEET_ID  = '1dd7_KlgfxNpBFCcCaN0D5gczsdVCZ1VGt_5zngW200o';
+  const SHEET_KEY = 'alps2026_sheet_v1';
+  const SHEET_TTL = 15*60*1000; // refresh every 15 minutes
+
+  const sheetCSVUrl = ()=>
+    `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=flow`;
+
+  // Full CSV parser — handles quoted fields and embedded commas
+  function parseCSVRows(text){
+    const rows=[];let row=[],f='',q=false;
+    for(let i=0;i<text.length;i++){
+      const c=text[i];
+      if(q){if(c==='"'&&text[i+1]==='"'){f+='"';i++;}else if(c==='"')q=false;else f+=c;}
+      else{if(c==='"')q=true;else if(c===','){row.push(f);f='';}else if(c==='\n'){row.push(f);rows.push(row);row=[];f='';}else if(c!=='\r')f+=c;}
+    }
+    if(f||row.length){row.push(f);rows.push(row);}
+    return rows;
+  }
+
+  // Parses the "flow" tab — day header rows have day# in col B; event rows have time in col A
+  function parseSheetCSV(csv){
+    const rows=parseCSVRows(csv);
+    const events={};
+    let currentDate=null;
+    const MNUM={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+    const CAT_TYPE={Flights:'flight',Food:'food',Sightseeing:'highlight',Entertainment:'highlight',Lodging:'key'};
+    const CHURCH_RX=/westminster|abbey|vatican|basilica|cathedral|chapel|evensong|prayer/i;
+    for(const row of rows){
+      const a=(row[0]||'').trim();
+      const b=(row[1]||'').trim();
+      const c=(row[2]||'').trim();
+      const d=(row[3]||'').trim();
+      const cat=(row[14]||'').trim();
+      if(!a||!c||a.includes('Date'))continue;
+      const dayNum=parseInt(b);
+      if(b&&!isNaN(dayNum)&&dayNum>0){
+        // Day header row — parse date from e.g. "Sat, May 30"
+        const m=a.match(/([A-Z][a-z]{2})\s+(\d+)/);
+        if(m&&MNUM[m[1]]){
+          currentDate=`2026-${String(MNUM[m[1]]).padStart(2,'0')}-${String(m[2]).padStart(2,'0')}`;
+          if(!events[currentDate])events[currentDate]=[];
+        }
+      } else if(currentDate){
+        // Event row — skip nightly lodging accounting entries
+        if(a==='11:59 PM'&&cat==='Lodging')continue;
+        const type=CHURCH_RX.test(c)?'church':(CAT_TYPE[cat]||'');
+        events[currentDate].push({time:a,text:c,note:d||'',type,group:'all'});
+      }
+    }
+    return events;
+  }
+
+  async function fetchSheet(){
+    if(!SHEET_ID)return null;
+    const res=await fetch(sheetCSVUrl());
+    if(!res.ok)throw new Error('sheet fetch failed');
+    return parseSheetCSV(await res.text());
+  }
+
+  async function fetchZone(z){
+    const r=await fetch(`${OM_BASE}?latitude=${z.lat}&longitude=${z.lon}&daily=temperature_2m_max,temperature_2m_min,weathercode,precipitation_probability_max&temperature_unit=fahrenheit&start_date=${z.start}&end_date=${z.end}&timezone=auto&forecast_days=16`);
+    if(!r.ok)throw new Error();return r.json();
+  }
+
+  function wxForDate(date,wxCache){
+    const zone=ZONES.find(z=>date>=z.start&&date<z.end);
+    if(!zone)return null;
+    const data=wxCache[zone.zone];
+    if(data?.daily?.time){
+      const idx=data.daily.time.indexOf(date);
+      if(idx!==-1)return{
+        hi:Math.round(data.daily.temperature_2m_max[idx]),
+        lo:Math.round(data.daily.temperature_2m_min[idx]),
+        code:data.daily.weathercode[idx],
+        rain:data.daily.precipitation_probability_max?.[idx]??null,
+        color:zone.color,
+        isAvg:false,
+      };
+    }
+    // fall back to historical zone averages
+    return{hi:zone.avgHi,lo:zone.avgLo,rain:zone.avgRain,code:null,color:zone.color,isAvg:true};
+  }
+
+  /* ── ITINERARY DATA ── */
+  // events: array of {time, text, note, type}
+  // splitEvents: {left:{label,events[]}, right:{label,events[]}} — for dual-group days
+    const DAYS=[
+    {
+      date:"2026-12-17",day:1,label:"Thursday, Dec 17",title:"Fly to Munich",loc:"✈️ Charlotte → Munich",color:"#64748b",
+      tip:"Wake at 2:00 AM on Munich time to start shifting. No caffeine after 2 PM. Wear the travel outfit (comfy pants, big jacket, boots) to save luggage space.",
+      events:[
+        {time:"2:00 PM",text:"Depart Stonewood for CLT",type:""},
+        {time:"2:15 PM",text:"Arrive CLT",type:""},
+        {time:"3:45 PM",text:"Board AA 762",note:"Conf: YAQZOG · Seats 30H & 30J",type:"flight"},
+        {time:"4:45 PM",text:"Depart CLT → MUC",type:"flight"},
+      ]
+    },
+    {
+      date:"2026-12-18",day:2,label:"Friday, Dec 18",title:"Arrive Munich → Bad Tölz → Achensee",loc:"🚗 Munich → Maurach am Achensee",color:"#2d7a50",
+      tip:"Book the Lufthansa Express bus online before the trip (€12.50 pp). Pick up the 10-day Austrian vignette at the border or online; the Achenpass route itself is toll-free.",
+      events:[
+        {time:"7:25 AM",text:"Arrive Munich (AA 762)",type:"flight"},
+        {time:"8:30 AM",text:"Clear customs & collect bags",type:""},
+        {time:"8:49 AM",text:"Lufthansa Express Bus → München Hbf",note:"€25 for 2 · book online · Hbf stop is 2-3 min from Enterprise",type:""},
+        {time:"9:45 AM",text:"Collect rental car, Enterprise Bahnhofplatz 5",note:"Conf: 2132440084 · inside NH Collection hotel",type:"key"},
+        {time:"10:15 AM",text:"Drive to Bad Tölz (1 hr 15)",type:""},
+        {time:"11:30 AM",text:"Park at Schlossplatz P12",note:"P12 has no time limit",type:""},
+        {time:"11:45 AM",text:"Lunch & Bad Tölz market",note:"Market opens 11 AM · check RS for lunch recs",type:"food"},
+        {time:"1:00 PM",text:"Get Austrian toll vignette (10-day)",type:""},
+        {time:"1:30 PM",text:"Scenic drive to Maurach via Achenpass (1 hr)",type:""},
+        {time:"2:30 PM",text:"Arrive Achensee, check in Arthur's",note:"Conf: 6188890501",type:"key"},
+        {time:"5:00 PM",text:"Contemplative Christmas at Häusererbühelkapelle",note:"Anklöpfler tradition",type:"highlight"},
+        {time:"7:00 PM",text:"Dinner at Arthur's Trattoria Venezia",note:"Reservation confirmed",type:"food"},
+      ]
+    },
+    {
+      date:"2026-12-19",day:3,label:"Saturday, Dec 19",title:"Hall Orgelspiel → Innsbruck & Nordkette",loc:"🇦🇹 Hall in Tirol → Innsbruck",color:"#1d4ed8",
+      tip:"The Dec 19 outfit: super warm but a little nicer, it covers the Orgelspiel, the summit, and Dunlin Bar. Lift tickets are 20% off from 3-5 PM; last cable car down is 5:00. Mornings are usually the clearest for views.",
+      events:[
+        {time:"8:30 AM",text:"Breakfast at Arthur's (included)",type:"food"},
+        {time:"9:30 AM",text:"Drive to Hall in Tirol",type:""},
+        {time:"10:45 AM",text:"Find seats at St. Nicholas Parish Church",type:""},
+        {time:"11:00 AM",text:"Christmas OrgelSPIEL",note:"Victor Aurel Veit + Bach",type:"highlight"},
+        {time:"11:30 AM",text:"Lunch at Hall Adventmarkt",note:"Stands open until 9 PM",type:"food"},
+        {time:"12:15 PM",text:"Drive to Innsbruck, park at Rathausgalerien",type:""},
+        {time:"12:45 PM",text:"Check in STAGE 12 Hotel by Penz",note:"Conf: 6443093898",type:"key"},
+        {time:"1:00 PM",text:"Rick Steves walking tour",note:"Starts right outside the hotel · passes 3 markets",type:"highlight"},
+        {time:"2:00 PM",text:"St. James Cathedral",type:""},
+        {time:"2:55 PM",text:"Hungerburgbahn funicular up",note:"Nordkette ticket ~€94 for 2 · buy day-of",type:"highlight"},
+        {time:"3:40 PM",text:"Top of Innsbruck (Hafelekar, 7,400 ft)",type:""},
+        {time:"3:45 PM",text:"Walk to Hafelekarspitze summit cross (10-15 min)",type:""},
+        {time:"4:27 PM",text:"Sunset at the top",note:"Golden hour from ~3:30",type:"highlight"},
+        {time:"5:00 PM",text:"Last Hafelekarbahn cable car down",type:""},
+        {time:"5:25 PM",text:"Hungerburg Christmas Market",note:"Live horn ensemble 5-6 PM",type:"highlight"},
+        {time:"6:30 PM",text:"Market dinner crawl",note:"Golden Roof → Märchengasse → Altstadt → Maria-Theresien-Str.",type:"food"},
+        {time:"8:30 PM",text:"Dunlin Bar",note:"Conf: 6PTZR3X8JGU · Front area · party of 2",type:"food"},
+      ]
+    },
+    {
+      date:"2026-12-20",day:4,label:"Sunday, Dec 20",title:"Castle Day → Augsburg",loc:"🚗 Innsbruck → Neuschwanstein → Augsburg",color:"#b45309",
+      tip:"Print both castle ticket confirmations before the trip. Boots for the castle walks; the Marienbrücke path can be icy. The King's Ticket covers the Neuschwanstein tour.",
+      events:[
+        {time:"7:15 AM",text:"Depart Innsbruck for Hohenschwangau (2 hr 15)",type:""},
+        {time:"10:00 AM",text:"Park at P4",note:"€16/day",type:""},
+        {time:"10:15 AM",text:"Shuttle uphill",note:"€3.50 return · carriage €8 up / €4 down",type:""},
+        {time:"10:45 AM",text:"Photos on Marienbrücke",type:"highlight"},
+        {time:"12:00 PM",text:"Neuschwanstein guided tour (35 min)",note:"King's Ticket · check in 11:45",type:"highlight"},
+        {time:"1:30 PM",text:"Lunch in the village",note:"Ludwigs Stüberl or Kainz",type:"food"},
+        {time:"2:55 PM",text:"Hohenschwangau Castle tour (45 min)",note:"Check in 2:45",type:"highlight"},
+        {time:"4:00 PM",text:"Depart for Augsburg (~2 hr)",type:""},
+        {time:"5:15 PM",text:"Check in Hotel am alten Park",note:"Conf: 5974704401 · parking €8/day",type:"key"},
+        {time:"5:30 PM",text:"Walk to Augsburg Christmas market",type:""},
+        {time:"6:00 PM",text:"The Angel Performance",note:"Market closes 8 PM",type:"highlight"},
+        {time:"8:00 PM",text:"Dinner at Ratskeller Augsburg",note:"Reservation confirmed",type:"food"},
+      ]
+    },
+    {
+      date:"2026-12-21",day:5,label:"Monday, Dec 21",title:"Rothenburg → Nuremberg",loc:"🚗 Augsburg → Rothenburg → Nürnberg",color:"#b91c1c",
+      tip:"Keep the morning stop spontaneous: Nördlingen or Dinkelsbühl, pick on the day. The German Christmas Museum is €4 low-season with the RS book.",
+      events:[
+        {time:"8:00 AM",text:"Depart Augsburg",type:""},
+        {time:"9:30 AM",text:"Spontaneous stop: Nördlingen or Dinkelsbühl",note:"Free parking at both",type:""},
+        {time:"12:00 PM",text:"Park in Rothenburg at P4",note:"€6/day",type:""},
+        {time:"12:15 PM",text:"Lunch: Tobingo Döner or Metzgerei Trumpp",type:"food"},
+        {time:"1:00 PM",text:"RS Rothenburg town walk (63 min)",note:"Go into whatever interests you",type:"highlight"},
+        {time:"3:00 PM",text:"Käthe Wohlfahrt + German Christmas Museum",type:"highlight"},
+        {time:"4:00 PM",text:"Christmas market at golden hour",type:""},
+        {time:"4:30 PM",text:"Drive to Nuremberg (1 hr 15)",type:""},
+        {time:"6:00 PM",text:"Check in Hotel Elch Boutique",note:"Conf: 5350083839 · get parking pass first",type:"key"},
+        {time:"6:30 PM",text:"Dinner & shopping at Christkindlesmarkt",note:"Market closes 9 PM",type:"food"},
+      ]
+    },
+    {
+      date:"2026-12-22",day:6,label:"Tuesday, Dec 22",title:"Nuremberg → Munich Markets",loc:"🚗 Nürnberg → Munich",color:"#0f766e",
+      tip:"Return the rental car by 7 PM. Tonight is the splurge dinner: Das Obers charges €50 pp for day-of cancellation.",
+      events:[
+        {time:"7:00 AM",text:"Drive to Munich (2 hr)",type:""},
+        {time:"9:30 AM",text:"Drop bags at Hotel Mirabell",note:"Conf: 5295380629",type:"key"},
+        {time:"10:00 AM",text:"Return rental car, Enterprise at Munich Hbf",type:""},
+        {time:"10:15 AM",text:"RS audio tour, stops 6-8",note:"St. Michael's and Frauenkirche are free",type:"highlight"},
+        {time:"10:30 AM",text:"Christkindlmarkt at Marienplatz",type:""},
+        {time:"12:00 PM",text:"St. Peter's Church",type:""},
+        {time:"12:30 PM",text:"Lunch at Viktualienmarkt",type:"food"},
+        {time:"1:00 PM",text:"RS walk, stops 4-5 and 9-15",type:"highlight"},
+        {time:"2:00 PM",text:"Christmas Village at the Residenz",type:""},
+        {time:"2:30 PM",text:"Munich Residenz (2-3 hrs)",note:"Closes 5 PM",type:"highlight"},
+        {time:"5:00 PM",text:"Medieval market at Wittelsbacherplatz",type:""},
+        {time:"6:45 PM",text:"Transit to dinner",type:""},
+        {time:"7:30 PM",text:"Dinner at Das Obers",note:"€50 pp day-of cancellation",type:"food"},
+      ]
+    },
+    {
+      date:"2026-12-23",day:7,label:"Wednesday, Dec 23",title:"Pinakothek, Hofbräuhaus & Tollwood",loc:"🇩🇪 Munich",color:"#0f766e",
+      tip:"Buy the Pinakothek combi-ticket and an all-day group transit pass. Tollwood is the last market of the trip.",
+      events:[
+        {time:"8:15 AM",text:"Breakfast at Gaststätte Großmarkthalle",note:"Classic breakfast sausage",type:"food"},
+        {time:"9:50 AM",text:"Arrive Pinakothek, store bags in a locker",note:"Buy combi-ticket",type:""},
+        {time:"10:00 AM",text:"Alte Pinakothek (3.5 hrs)",type:"highlight"},
+        {time:"1:30 PM",text:"Lunch at LeDu Happy Dumplings",type:"food"},
+        {time:"2:30 PM",text:"Pinakothek der Moderne (1.5 hrs)",note:"Open until 6 PM",type:"highlight"},
+        {time:"4:00 PM",text:"Sunset at Chinese Tower market",note:"Milchhäusl kiosk has the vintage ski lifts",type:"highlight"},
+        {time:"7:00 PM",text:"Hofbräuhaus: beer & oompah music",note:"Music 6-11 PM",type:"food"},
+        {time:"8:30 PM",text:"Dinner & final market at Tollwood",type:"food"},
+        {time:"10:00 PM",text:"Walk back to the hotel (11 min)",type:""},
+      ]
+    },
+    {
+      date:"2026-12-24",day:8,label:"Thursday, Dec 24",title:"Fly Home → Christmas Eve",loc:"✈️ Munich → Charlotte",color:"#64748b",
+      tip:"The Dec 24 S-Bahn timetable is not published yet; recheck train times the week before. Lounge entry from 3 hrs before departure. No preclearance at MUC, so customs happens at CLT.",
+      events:[
+        {time:"5:30 AM",text:"Wake, pack, check out",type:""},
+        {time:"6:15 AM",text:"S-Bahn from Munich Hbf → MUC (~40 min)",note:"€30.20 for 2 · buy in MVV app or at station",type:""},
+        {time:"7:30 AM",text:"Arrive MUC, check in & drop bags",type:""},
+        {time:"7:45 AM",text:"Breakfast at Airport Lounge World",note:"T1 pier, Level 4 · Priority Pass",type:"food"},
+        {time:"9:30 AM",text:"Board AA 763",note:"Conf: YAQZOG · Seats 30H & 30J",type:"flight"},
+        {time:"10:20 AM",text:"Depart MUC → CLT",type:"flight"},
+        {time:"2:35 PM",text:"Arrive Charlotte",type:"flight"},
+        {time:"3:00 PM",text:"Airport pickup by Mom & Dad",type:""},
+        {time:"5:45 PM",text:"Christmas Eve at New City Church SouthPark",note:"2500 Carmel Rd",type:"highlight"},
+      ]
+    },
+  ];
+
+  /* ── WEATHER ZONE CARD ── */
+  function WeatherCard({zone,data,loading}){
+    const eta=daysUntil(zone.start);
+    const days=data?.daily?.time||[];
+    const has=days.length>0;
+    return(
+      <div className="weather-card" style={{borderLeftColor:zone.color}}>
+        <div className="wc-zone" style={{color:zone.color}}>{zone.zone}</div>
+        <div className="wc-dates">{zone.start.slice(5).replace('-','/')} – {zone.end.slice(5).replace('-','/')}</div>
+        <div className="wc-desc">{zone.desc}</div>
+        <div className="wc-forecast">
+          {loading&&!has&&<div className="wc-loading">fetching…</div>}
+          {!loading&&!has&&<div className="wc-pending">
+            <span className="wc-avgs">↑{zone.avgHi}°F<small> avg</small>&nbsp; ↓{zone.avgLo}°F<small> avg</small></span>
+            {eta>0&&<span className="wc-eta">Forecast in ~{eta}d</span>}
+          </div>}
+          {has&&<div className="wc-days">{days.map((d,i)=>{
+            const rain=data.daily.precipitation_probability_max?.[i];
+            return(
+              <div className="wc-day" key={d}>
+                <div className="wc-day-label">{dayLabel(d)}</div>
+                <div className="wc-day-icon">{wmoEmoji(data.daily.weathercode[i])}</div>
+                <div className="wc-day-hi">{Math.round(data.daily.temperature_2m_max[i])}°</div>
+                <div className="wc-day-lo">{Math.round(data.daily.temperature_2m_min[i])}°</div>
+                {rain!=null&&<div className="wc-day-rain">💧{rain}%</div>}
+              </div>
+            );
+          })}</div>}
+        </div>
+      </div>
+    );
+  }
+
+  /* ── TIMELINE ── */
+  function Timeline({events}){
+    return(
+      <div className="timeline">
+        {events.map((e,i)=>(
+          <div className="tl-item" key={i}>
+            <div className="tl-dot-wrap"><div className={`tl-dot${e.type?' '+e.type:''}`}/></div>
+            <div className="tl-text">
+              {e.time&&<div className="tl-time">{e.time}</div>}
+              <div className="tl-desc">{e.text}</div>
+              {e.note&&<div className="tl-note">{e.note}</div>}
+            </div>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  /* ── DAY CARD ── */
+  function DayCard({day,wxCache}){
+    const [open,setOpen]=useState(false);
+    const wx=wxForDate(day.date,wxCache);
+    const isPast=day.date<TODAY;
+    return(
+      <div className="day-card" style={isPast?{opacity:0.45,filter:'grayscale(25%)'}:undefined}>
+        <div className="day-header" onClick={()=>setOpen(o=>!o)}>
+          <div className="day-num" style={{background:day.color}}>{day.day}</div>
+          <div className="day-header-body">
+            <div className="day-header-left">
+              <div className="day-date-label">{day.label}</div>
+              <div className="day-title">{day.title}</div>
+              <div className="day-location">{day.loc}</div>
+            </div>
+            <div className="day-header-right">
+              {wx
+                ?<div className="day-wx">
+                  {!wx.isAvg&&<div className="day-wx-icon">{wmoEmoji(wx.code)}</div>}
+                  <div className="day-wx-temps" style={{color:wx.isAvg?'var(--ink-muted)':wx.color}}>↑{wx.hi}° ↓{wx.lo}°</div>
+                  {wx.rain!=null&&<div className="day-wx-rain">💧{wx.rain}%{wx.isAvg?' avg':''}</div>}
+                  {wx.isAvg&&<div style={{fontSize:9,color:'#c4b9af',marginTop:1,textAlign:'right'}}>historical avg</div>}
+                </div>
+                :<div className="day-wx"><div className="day-wx-pending">no forecast</div></div>
+              }
+              <span className={`day-chevron${open?' open':''}`}>▼</span>
+            </div>
+          </div>
+        </div>
+        {open&&(
+          <div className="day-body">
+            <div className="day-tip"><strong>💡 </strong>{day.tip}</div>
+            {day.splitEvents&&(
+              <div className="split-timeline">
+                <div className="split-col">
+                  <div className="split-col-label">{day.splitEvents.left.label}</div>
+                  <Timeline events={day.splitEvents.left.events}/>
+                </div>
+                <div className="split-col">
+                  <div className="split-col-label">{day.splitEvents.right.label}</div>
+                  <Timeline events={day.splitEvents.right.events}/>
+                </div>
+              </div>
+            )}
+            {day.events&&day.events.length>0&&(
+              <>
+                {day.splitEvents&&<div style={{borderTop:'1px solid var(--rule)',margin:'10px 0 12px',paddingTop:2}}><div className="split-col-label" style={{marginBottom:8}}>🤝 Full Group</div></div>}
+                <Timeline events={day.events}/>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  /* ── PACKING DATA ── */
+  
+
+  /* ── APP ── */
+  function App(){
+    const [tab,      setTab]      = useState('itinerary');
+    const todayRef = useRef(null);
+    const [wxCache,  setWxCache]  = useState(()=>{try{return JSON.parse(localStorage.getItem(WEATHER_KEY))||{};}catch{return{};}});
+    const [wxLoading,setWxLoading]= useState(false);
+    const [sheetData,setSheetData]= useState(()=>{try{const s=JSON.parse(localStorage.getItem(SHEET_KEY));return s?.data||null;}catch{return null;}});
+    const [sheetTs,  setSheetTs]  = useState(()=>{try{return JSON.parse(localStorage.getItem(SHEET_KEY))?._ts||null;}catch{return null;}});
+    const [sheetLoading,setSheetLoading]=useState(false);
+    const [sheetErr,setSheetErr]  = useState(null);
+    const [showPast, setShowPast] = useState(false);
+
+
+    const loadWeather=useCallback(async(force=false)=>{
+      const ts=wxCache._ts;
+      if(!force&&ts&&(Date.now()-ts)<WEATHER_TTL)return;
+      setWxLoading(true);
+      try{
+        const results=await Promise.allSettled(ZONES.map(z=>fetchZone(z)));
+        const fresh={_ts:Date.now()};
+        results.forEach((r,i)=>{if(r.status==='fulfilled'&&r.value?.daily?.time?.length>0)fresh[ZONES[i].zone]=r.value;});
+        setWxCache(fresh);
+        localStorage.setItem(WEATHER_KEY,JSON.stringify(fresh));
+      }catch(e){}
+      setWxLoading(false);
+    },[wxCache._ts]);
+
+    useEffect(()=>{loadWeather();},[]);
+
+    const loadSheet=useCallback(async(force=false)=>{
+      if(!SHEET_ID)return;
+      if(!force&&sheetTs&&(Date.now()-sheetTs)<SHEET_TTL)return;
+      setSheetLoading(true);setSheetErr(null);
+      try{
+        const data=await fetchSheet();
+        if(data){
+          const payload={_ts:Date.now(),data};
+          localStorage.setItem(SHEET_KEY,JSON.stringify(payload));
+          setSheetData(data);setSheetTs(payload._ts);
+        }
+      }catch(e){setSheetErr('Could not load sheet — check it is set to public/viewer.');}
+      setSheetLoading(false);
+    },[sheetTs]);
+
+    useEffect(()=>{loadSheet();},[]);
+
+    useEffect(()=>{
+      if(tab!=='itinerary'||!todayRef.current)return;
+      const hdr=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hdr'))||148;
+      const top=todayRef.current.getBoundingClientRect().top+window.scrollY-hdr-8;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+    },[tab]);
+
+    // merge sheet events into a day — returns {events, splitEvents} overrides
+    const resolveDay=useCallback((day)=>{
+      if(!sheetData||!sheetData[day.date])return{events:day.events,splitEvents:day.splitEvents};
+      const rows=sheetData[day.date];
+      const allRows =rows.filter(r=>r.group==='all'||r.group==='');
+      const leftRows=rows.filter(r=>r.group==='left');
+      const rightRows=rows.filter(r=>r.group==='right');
+      const toEvent=r=>({time:r.time,text:r.text,note:r.note,type:r.type});
+      // if sheet has split (left/right) rows, build splitEvents preserving labels from hardcoded
+      if(leftRows.length||rightRows.length){
+        const base=day.splitEvents||{left:{label:'Group A',events:[]},right:{label:'Group B',events:[]}};
+        return{
+          splitEvents:{left:{label:base.left.label,events:leftRows.map(toEvent)},right:{label:base.right.label,events:rightRows.map(toEvent)}},
+          events:allRows.length?allRows.map(toEvent):day.events,
+        };
+      }
+      // day has a hardcoded split layout and sheet has no left/right rows — preserve the split as-is
+      if(day.splitEvents)return{events:day.events,splitEvents:day.splitEvents};
+      return{events:allRows.length?allRows.map(toEvent):day.events,splitEvents:day.splitEvents};
+    },[sheetData]);
+
+
+    return(
+      <div>
+        <div className="app-header">
+          <div className="header-title">Alps 2026</div>
+          <div className="header-dates">Dec 17 – 24</div>
+          <div className="header-route">🇩🇪 Munich &nbsp;→&nbsp; 🇦🇹 Tirol &nbsp;→&nbsp; 🏰 Castles &nbsp;→&nbsp; 🇩🇪 Franconia</div>
+          <div className="tab-bar">
+            <button className={`tab-btn${tab==='itinerary'?' active':''}`} onClick={()=>setTab('itinerary')}>🗓 Itinerary</button>
+            <button className={`tab-btn${tab==='weather'?' active':''}`} onClick={()=>setTab('weather')}>🌤 Weather</button>
+          </div>
+        </div>
+
+        {tab==='itinerary'&&(
+          <div className="tab-content">
+            <div className="sl">
+              25 Days · tap ▼ to expand
+              {SHEET_ID&&(
+                <span style={{marginLeft:'auto',display:'flex',alignItems:'center',gap:6,flexShrink:0}}>
+                  {sheetErr&&<span style={{fontSize:10,color:'var(--stamp-red)'}}>{sheetErr}</span>}
+                  {sheetTs&&!sheetErr&&<span style={{fontSize:10,color:'#c4b9af'}}>sheet {timeAgo(sheetTs)}</span>}
+                  <button className="refresh-btn" onClick={()=>loadSheet(true)} disabled={sheetLoading} style={{fontSize:10}}>
+                    {sheetLoading?'↻ syncing…':'↻ sync sheet'}
+                  </button>
+                </span>
+              )}
+            </div>
+            {(()=>{
+              const past=DAYS.filter(d=>d.date<TODAY);
+              const current=DAYS.filter(d=>d.date>=TODAY);
+              return(<>
+                {past.length>0&&<>
+                  <button className="refresh-btn" onClick={()=>setShowPast(p=>!p)} style={{width:'100%',textAlign:'left',padding:'9px 14px',borderRadius:8,marginBottom:8,fontSize:12}}>
+                    {showPast?'▲ Hide':'▶ Show'} {past.length} past {past.length===1?'day':'days'}
+                  </button>
+                  {showPast&&past.map(d=>{const resolved=resolveDay(d);return(<div key={d.date}><DayCard day={{...d,...resolved}} wxCache={wxCache}/></div>);})}
+                </>}
+                {current.map(d=>{const resolved=resolveDay(d);return(<div key={d.date} ref={d.date===TODAY?todayRef:null}><DayCard day={{...d,...resolved}} wxCache={wxCache}/></div>);})}
+              </>);
+            })()}
+            <div className="app-footer">AJ &amp; Emery · Alps 2026 · Dec 17–24</div>
+          </div>
+        )}
+
+        {tab==='weather'&&(
+          <div className="tab-content">
+            <div className="sl">Forecast by Destination</div>
+            <div className="weather-grid">
+              {ZONES.map(z=><WeatherCard key={z.zone} zone={z} data={wxCache[z.zone]} loading={wxLoading}/>)}
+            </div>
+            <div className="wx-footer">
+              <span className="wx-updated">{wxCache._ts?`Updated ${timeAgo(wxCache._ts)} · refreshes every 6h`:'Fetching forecasts…'}</span>
+              <button className="refresh-btn" onClick={()=>loadWeather(true)} disabled={wxLoading}>{wxLoading?'↻ updating…':'↻ refresh'}</button>
+            </div>
+            <div className="app-footer">Open-Meteo · free · no API key · 16-day window</div>
+          </div>
+        )}
+
+      </div>
+    );
+  }
+
+  ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
